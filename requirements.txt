@@ -1,0 +1,9 @@
+# Windows runtime. Use CPython 3.11 through 3.15.
+bottle==0.13.5
+cffi==2.1.1
+clr-loader==0.3.1
+proxy-tools==0.1.0
+pycparser==3.12
+pythonnet==3.2.1
+pywebview==6.2.1
+typing-extensions==4.16.0
